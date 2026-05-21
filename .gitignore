@@ -1,0 +1,7 @@
+# Dependencias del harness de pruebas (se reinstalan con `npm install`)
+node_modules/
+
+# Artefactos volátiles de Playwright
+test-results/
+playwright-report/
+pruebas/_resultados.json

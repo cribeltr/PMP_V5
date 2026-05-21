@@ -1,0 +1,16 @@
+{
+  "name": "pmp-sec-hhha",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Harness de pruebas del contrato funcional de PMP_V3_R10.html (la herramienta es un HTML standalone; estas dependencias son solo para testing).",
+  "scripts": {
+    "test": "playwright test --config=pruebas/playwright.config.js",
+    "dataset": "node pruebas/generar_dataset.js"
+  },
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "jszip": "3.10.1",
+    "xlsx": "0.18.5"
+  }
+}
